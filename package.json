@@ -1,0 +1,19 @@
+{
+  "name": "tweet-hunter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TweetHunter — ابزار اتوماسیون مارکتینگ توئیتر مبتنی بر هوش مصنوعی",
+  "scripts": {
+    "db:reset": "supabase db reset",
+    "db:migrate": "supabase db push",
+    "db:seed": "supabase db reset --seed",
+    "start": "supabase start",
+    "stop": "supabase stop",
+    "functions:serve": "supabase functions serve",
+    "functions:deploy": "supabase functions deploy",
+    "gen:types": "supabase gen types typescript --linked"
+  },
+  "devDependencies": {
+    "supabase": ">=1.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "serve": "supabase functions serve --no-verify-jwt",
+    "deploy": "supabase functions deploy"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "lib": ["deno.ns", "deno.unstable", "dom"]
+  },
+  "imports": {
+    "supabase/": "https://esm.sh/@supabase/supabase-js@2/",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2",
+    "_shared/": "./supabase/functions/_shared/"
+  }
+}

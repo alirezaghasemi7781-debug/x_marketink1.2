@@ -1,0 +1,23 @@
+# config.toml — تنظیمات پایه Supabase CLI
+[project]
+id = ""  # شناسه پروژه Supabase را اینجا وارد کنید
+
+[api]
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+
+[db]
+port = 54322
+
+[studio]
+port = 54323
+
+[auth]
+site_url = "http://localhost:54321"
+additional_redirect_urls = ["http://localhost:54321/auth/v1/callback"]
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
